@@ -102,6 +102,7 @@ For further you can take help from the  uploaded Code vault.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/rahulbh8077/DSA-Array/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rahulbh8077/DSA-Array/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/rahulbh8077/DSA-Array/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rahulbh8077/DSA-Array/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rahulbh8077/DSA-Array/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rahulbh8077/DSA-Array/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -145,6 +146,7 @@ For further you can take help from the  uploaded Code vault.
 | [0166-fraction-to-recurring-decimal](https://github.com/rahulbh8077/DSA-Array/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0264-ugly-number-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/rahulbh8077/DSA-Array/tree/master/1357-apply-discount-every-n-orders) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rahulbh8077/DSA-Array/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rahulbh8077/DSA-Array/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -633,6 +635,7 @@ For further you can take help from the  uploaded Code vault.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/rahulbh8077/DSA-Array/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/rahulbh8077/DSA-Array/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
