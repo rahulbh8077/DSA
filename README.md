@@ -190,6 +190,7 @@ For further you can take help from the  uploaded Code vault.
 | [0264-ugly-number-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0264-ugly-number-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rahulbh8077/DSA-Array/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rahulbh8077/DSA-Array/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rahulbh8077/DSA-Array/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rahulbh8077/DSA-Array/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -319,6 +320,7 @@ For further you can take help from the  uploaded Code vault.
 | [0035-search-insert-position](https://github.com/rahulbh8077/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/rahulbh8077/DSA-Array/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/rahulbh8077/DSA-Array/tree/master/0074-search-a-2d-matrix) |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rahulbh8077/DSA-Array/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rahulbh8077/DSA-Array/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/rahulbh8077/DSA-Array/tree/master/3934-smallest-unique-subarray) |
@@ -555,6 +557,7 @@ For further you can take help from the  uploaded Code vault.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/rahulbh8077/DSA-Array/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rahulbh8077/DSA-Array/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -585,10 +588,12 @@ For further you can take help from the  uploaded Code vault.
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/rahulbh8077/DSA-Array/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/rahulbh8077/DSA-Array/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 ## Graph Theory
 |  |
 | ------- |
@@ -607,6 +612,7 @@ For further you can take help from the  uploaded Code vault.
 | ------- |
 | [0204-count-primes](https://github.com/rahulbh8077/DSA-Array/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/rahulbh8077/DSA-Array/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rahulbh8077/DSA-Array/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
@@ -655,4 +661,12 @@ For further you can take help from the  uploaded Code vault.
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/rahulbh8077/DSA-Array/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
