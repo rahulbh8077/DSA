@@ -99,6 +99,7 @@ For further you can take help from the  uploaded Code vault.
 | [0150-evaluate-reverse-polish-notation](https://github.com/rahulbh8077/DSA-Array/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0179-largest-number](https://github.com/rahulbh8077/DSA/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/rahulbh8077/DSA-Array/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rahulbh8077/DSA-Array/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rahulbh8077/DSA-Array/tree/master/1202-smallest-string-with-swaps) |
@@ -150,6 +151,7 @@ For further you can take help from the  uploaded Code vault.
 | [0166-fraction-to-recurring-decimal](https://github.com/rahulbh8077/DSA-Array/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/rahulbh8077/DSA-Array/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/rahulbh8077/DSA-Array/tree/master/1357-apply-discount-every-n-orders) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rahulbh8077/DSA-Array/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -192,6 +194,7 @@ For further you can take help from the  uploaded Code vault.
 | [0258-add-digits](https://github.com/rahulbh8077/DSA-Array/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rahulbh8077/DSA-Array/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
@@ -309,6 +312,7 @@ For further you can take help from the  uploaded Code vault.
 | [0075-sort-colors](https://github.com/rahulbh8077/DSA-Array/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rahulbh8077/DSA-Array/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/rahulbh8077/DSA/tree/master/0179-largest-number) |
+| [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rahulbh8077/DSA-Array/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rahulbh8077/DSA-Array/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -331,6 +335,7 @@ For further you can take help from the  uploaded Code vault.
 | [0035-search-insert-position](https://github.com/rahulbh8077/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/rahulbh8077/DSA-Array/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/rahulbh8077/DSA-Array/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/rahulbh8077/DSA-Array/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rahulbh8077/DSA-Array/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rahulbh8077/DSA-Array/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -457,6 +462,7 @@ For further you can take help from the  uploaded Code vault.
 | [0089-gray-code](https://github.com/rahulbh8077/DSA-Array/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/rahulbh8077/DSA-Array/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/rahulbh8077/DSA-Array/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rahulbh8077/DSA-Array/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/rahulbh8077/DSA-Array/tree/master/3882-minimum-xor-path-in-a-grid) |
