@@ -112,6 +112,7 @@ For further you can take help from the  uploaded Code vault.
 | [2089-find-target-indices-after-sorting-array](https://github.com/rahulbh8077/DSA-Array/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rahulbh8077/DSA-Array/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/rahulbh8077/DSA-Array/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/rahulbh8077/DSA-Array/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rahulbh8077/DSA-Array/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rahulbh8077/DSA-Array/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -154,6 +155,7 @@ For further you can take help from the  uploaded Code vault.
 | [0268-missing-number](https://github.com/rahulbh8077/DSA-Array/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/rahulbh8077/DSA-Array/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/rahulbh8077/DSA-Array/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/rahulbh8077/DSA-Array/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rahulbh8077/DSA-Array/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rahulbh8077/DSA-Array/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rahulbh8077/DSA-Array/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -442,6 +444,7 @@ For further you can take help from the  uploaded Code vault.
 | [0068-text-justification](https://github.com/rahulbh8077/DSA-Array/tree/master/0068-text-justification) |
 | [0258-add-digits](https://github.com/rahulbh8077/DSA-Array/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rahulbh8077/DSA-Array/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/rahulbh8077/DSA-Array/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/rahulbh8077/DSA-Array/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rahulbh8077/DSA-Array/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Quicksort
